@@ -48,7 +48,7 @@ Call me [Nguyen](https://www.youtube.com/shorts/qCDNJUHRlaM).
 
 I am a [Research Software Engineer](https://ukrse.github.io/who.html) at [Aalto University](https://www.aalto.fi/), funded by the LUMI AI Factory and affiliated with the [ELLIS Institute Finland](https://www.ellisinstitute.fi/).
 
-My work sits at the intersection of machine learning, scientific computing, and research software engineering. My expertise spans **machine learning, MLOps, and scientific computing**. I am interested in scalable ML workflows, deep learning optimization, HPC, and reproducible research software.
+My expertise spans **machine learning, MLOps, and scientific computing**. In particular, I help researchers optimize machine learning training and computational performance, design automated and reproducible research workflows, and build portable, containerized computing environments for scalable research. 
 
 I earned my PhD in Computer Science from Aalto University in 2026, under the supervision of [Dr. Talayeh Aledavood](https://talayeh.xyz/) at the [DigiTraces Lab](https://www.digitraceslab.com/). My [dissertation](https://aaltodoc.aalto.fi/items/d0cd3534-4e5f-4ea3-8fb9-e11e0fa6953f) studies how longitudinal data from smartphones and wearable devices can be used to characterize daily routines and analyze mental health.
 
